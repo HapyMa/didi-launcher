@@ -7,11 +7,11 @@
       "en": "DidiLauncher",
       "pkg": "com.didi.launcher",
       "desc": "车机主屏。分屏画中画、默认桌面接管、日志回传与热更新。",
-      "versionName": "9.58",
-      "versionCode": 140,
-      "apk": "DidiLauncher-v9.58.apk",
-      "sha256": "5C93CDD025C21239E94172A244F6CDD6C4A65838856E4836E5B6529CA0EEEF8A",
-      "downloadUrl": "https://didi-launcher-cloud-91345.app.workbuddy.host/files/DidiLauncher-v9.58.apk?sharecode=HN5HWIBV2W"
+      "versionName": "9.59",
+      "versionCode": 141,
+      "apk": "DidiLauncher-v9.59.apk",
+      "sha256": "00140FE1CECEB20672B2442BC2F8870ECD140ED9CA51760A97D1FBC4CD3B26FD",
+      "downloadUrl": "https://didi-launcher-cloud-91345.app.workbuddy.host/files/DidiLauncher-v9.59.apk?sharecode=HN5HWIBV2W"
     },
     {
       "key": "carremote",
