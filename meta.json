@@ -7,10 +7,10 @@
       "en": "DidiLauncher",
       "pkg": "com.didi.launcher",
       "desc": "车机主屏。分屏画中画、默认桌面接管、日志回传与热更新。",
-      "versionName": "9.62",
-      "versionCode": 144,
-      "apk": "DidiLauncher-v9.62.apk",
-      "sha256": "979C3C853B677775198B238EA5C3D6994A9FA84339B1128A127999844C1A3FB0",
+      "versionName": "9.63",
+      "versionCode": 145,
+      "apk": "DidiLauncher-v9.63.apk",
+      "sha256": "F3EDBED93FBACB04EA5F53DC2BBB7259EC0625F28CEA9A788C0C59809792B817",
       "downloadUrl": "https://didi-launcher-cloud-91345.app.workbuddy.host/files/DidiLauncher-v9.62.apk?sharecode=HN5HWIBV2W"
     },
     {
